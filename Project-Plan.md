@@ -1,0 +1,1 @@
+The goal of this project is to recreate the game "lingo" with a java swing application

@@ -25,5 +25,3 @@ a full basket consist's of
  - 1 blue ball with question mark
  - 3 red balls with gives the turn to the enemy
  - 3 green balls, grab another ball and keep the green balls. if the team has 3 green balls the team wins the jackpot and the balls get thrown back in the grabble basket
-
-if "lingo" is achieved 
